@@ -4,940 +4,530 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="robots" content="noindex">
-<meta name="description" content="Oppija AI — ten short cards for teachers, and a short survey. Research study, University of Jyväskylä.">
-<title>Oppija AI</title>
-<style>
-:root{
-  --app-bg:#FAF8F5;
-  --post:#FFFFFF;
-  --line:#E7E3DC;
-  --line-soft:#F1EDE7;
-  --text:#191B29;
-  --muted:#6B6F80;
-  --accent:#3A3F9E;
-  --accent-ink:#FFFFFF;
-  --accent-soft:#ECEDFA;
-  --ok:#1F6B4B;
-  --good:#1F6B4B; --good-soft:#E6F1EB;
-  --warn:#A8471F; --warn-soft:#FAEDE6;
-  --t:150ms cubic-bezier(.4,0,.2,1);
-  --col:460px;
+<meta name="theme-color" content="#FAF8F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1018" media="(prefers-color-scheme: dark)">
 
-  --cat-spark-bg:#FBF0E2;    --cat-spark-fg:#7A4A12;   --cat-spark-a:#E8A74C; --cat-spark-b:#C8642A;
-  --cat-mirror-bg:#EFEAFB;   --cat-mirror-fg:#4B3195;  --cat-mirror-a:#8E7BE8; --cat-mirror-b:#5A3FBF;
-  --cat-bridge-bg:#FBE9EC;   --cat-bridge-fg:#8A2C42;  --cat-bridge-a:#E8808F; --cat-bridge-b:#B93E5C;
-  --cat-compass-bg:#E3F2F0;  --cat-compass-fg:#11574E; --cat-compass-a:#5FB5A5; --cat-compass-b:#1C7A6B;
+<!-- ===================== SEO ===================== -->
+<title>Educator AI Literacy: Research, Framework and Teacher Training — Shenoy &amp; Saarela, University of Jyväskylä</title>
+<meta name="description" content="Peer-reviewed research on educator AI literacy and generative AI in teacher professional development. The GenAI-TPD framework (5 competency domains, 4 stages), a meta-analysis of 15,919 teachers in 19 countries, and how Shenoy &amp; Saarela work with school and institutional leaders. Ask the researchers a question.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://www.oppija.com/">
+<meta name="author" content="Prashanth Shenoy, Mirka Saarela">
+<meta name="keywords" content="educator AI literacy, teacher AI literacy, generative AI teacher professional development, GenAI-TPD framework, AI literacy training for teachers, teacher adoption of AI, technology acceptance model AI teachers, AI ethics in schools, prompt engineering for teachers, University of Jyväskylä, Shenoy Saarela">
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Oppija">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://www.oppija.com/">
+<meta property="og:title" content="Educator AI Literacy: Research, Framework and Teacher Training">
+<meta property="og:description" content="What teachers need to know about AI, why they adopt or resist it, and what changes classroom practice. Peer-reviewed research from the University of Jyväskylä, and a direct line to the researchers.">
+<meta property="og:image" content="https://www.oppija.com/educator-ai-literacy-teacher-training-research-shenoy-saarela/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Educator AI Literacy: Research, Framework and Teacher Training">
+<meta name="twitter:description" content="Peer-reviewed research on educator AI literacy from the University of Jyväskylä. Ask the researchers a question.">
+<meta name="twitter:image" content="https://www.oppija.com/educator-ai-literacy-teacher-training-research-shenoy-saarela/icon-512.png">
+
+<!-- App-like on phones -->
+<link rel="manifest" href="/educator-ai-literacy-teacher-training-research-shenoy-saarela/manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="/educator-ai-literacy-teacher-training-research-shenoy-saarela/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/educator-ai-literacy-teacher-training-research-shenoy-saarela/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Educator AI Literacy">
+
+<!-- ===================== Structured data ===================== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.oppija.com/#webpage",
+      "url": "https://www.oppija.com/",
+      "name": "Educator AI Literacy: Research, Framework and Teacher Training — Shenoy & Saarela",
+      "description": "Peer-reviewed research on educator AI literacy and generative AI in teacher professional development, and how the researchers work with institutional leaders.",
+      "inLanguage": "en",
+      "isPartOf": { "@type": "WebSite", "name": "Oppija", "url": "https://www.oppija.com/" },
+      "about": [
+        { "@type": "Thing", "name": "Educator AI literacy" },
+        { "@type": "Thing", "name": "Generative AI in teacher professional development" },
+        { "@type": "Thing", "name": "Teacher adoption of artificial intelligence" }
+      ],
+      "author": [
+        { "@id": "https://www.oppija.com/educator-ai-literacy-teacher-training-research-shenoy-saarela/#shenoy" },
+        { "@id": "https://www.oppija.com/educator-ai-literacy-teacher-training-research-shenoy-saarela/#saarela" }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.oppija.com/educator-ai-literacy-teacher-training-research-shenoy-saarela/#shenoy",
+      "name": "Prashanth Shenoy",
+      "jobTitle": "Researcher, educator AI literacy",
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "University of Jyväskylä, Faculty of Information Technology", "url": "https://www.jyu.fi/en/faculty-of-information-technology" },
+      "knowsAbout": ["educator AI literacy", "generative AI in teacher professional development", "technology acceptance", "AI literacy interventions"]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.oppija.com/educator-ai-literacy-teacher-training-research-shenoy-saarela/#saarela",
+      "name": "Mirka Saarela",
+      "honorificPrefix": "Dr",
+      "jobTitle": "Researcher, educator AI literacy and AI ethics in education",
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "University of Jyväskylä, Faculty of Information Technology", "url": "https://www.jyu.fi/en/faculty-of-information-technology" },
+      "knowsAbout": ["AI ethics in education", "explainable AI", "educational data mining", "educator AI literacy"]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "A critical review and actionable framework for integrating generative AI into teacher professional development",
+      "author": ["Prashanth Shenoy", "Mirka Saarela"],
+      "datePublished": "2026",
+      "isPartOf": { "@type": "Periodical", "name": "Discover Education" },
+      "identifier": "https://doi.org/10.1007/s44217-026-01579-7",
+      "url": "https://doi.org/10.1007/s44217-026-01579-7"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "Explaining teacher adoption of AI through the technology acceptance model: a meta-analysis and systematic review",
+      "author": ["Prashanth Shenoy", "Mirka Saarela"],
+      "datePublished": "2026",
+      "isPartOf": { "@type": "Periodical", "name": "Artificial Intelligence Review" },
+      "identifier": "https://doi.org/10.1007/s10462-026-11736-x",
+      "url": "https://doi.org/10.1007/s10462-026-11736-x"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "headline": "From post-hoc regulation to runtime governance: ethics and explainability in AI-driven education",
+      "author": ["Mirka Saarela", "Prashanth Shenoy"],
+      "datePublished": "2026",
+      "isPartOf": { "@type": "Periodical", "name": "2026 8th International Congress on Human-Computer Interaction, Optimization and Robotic Applications (ICHORA)" },
+      "identifier": "https://doi.org/10.1109/ICHORA69329.2026.11536988",
+      "url": "https://doi.org/10.1109/ICHORA69329.2026.11536988"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is educator AI literacy?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Educator AI literacy is the set of competencies a teacher needs to use, judge and govern AI in their own classroom. In the GenAI-TPD framework it is described as five domains: Technical Fluency, Pedagogical Integration, Critical Evaluation, Ethical Reasoning and Collaborative Practice, developed over four stages from Exploration to Peer Exchange." }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should AI literacy training for teachers be?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Short training works when it is structured. The first stage of the GenAI-TPD framework, Exploration, is about 6–10 contact hours, and this is where the evidence for immediate gains in AI literacy and reduced technology anxiety is strongest. Lasting change in classroom practice needs the later stages: 6–12 weeks of Integration, Critical Reflection and continuous Peer Exchange." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do teachers adopt or resist AI?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A 2026 meta-analysis and systematic review of 38 studies covering 15,919 teachers in 19 countries found that perceived usefulness and ease of use predict teachers' intention to use AI, but that AI literacy and trust act as preconditions for judging AI useful, and that acceptance shifts from a functional question to one of professional identity. Predicting adoption needs variables beyond the classic Technology Acceptance Model." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do teachers become over-reliant on generative AI?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Over-reliance is a design problem, not an inevitable outcome. Programmes that ask teachers to judge first and then consult AI, that seed errors for teachers to find, and that work in peer pairs are the ones the evidence links to teachers staying pedagogically independent." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why researchers from Finland?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Finland's schools and teacher education are among the most studied in the world, and the system is built on trusting teachers as research-trained professionals. Shenoy and Saarela bring that stance to AI literacy: teachers as judges of tools, not operators. Their evidence comes from Finland, India and reviews spanning 19 countries, and they are careful not to claim any country has AI in education solved." }
+        },
+        {
+          "@type": "Question",
+          "name": "Should AI ethics be part of teacher professional development?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, as a competency rather than a slide. Only a small minority of reviewed programmes offered teachers a structured ethical framework despite UNESCO and OECD guidance. Effective programmes have each teacher draft a classroom AI-use policy covering data privacy, age limits, academic integrity, bias and transparency with students and parents." }
+        }
+      ]
+    }
+  ]
 }
-@media (prefers-color-scheme:dark){
-  :root{
-    --app-bg:#0F1018; --post:#191B26; --line:#2A2D3E; --line-soft:#222432;
-    --text:#ECEAF3; --muted:#A0A4B8; --accent:#9CA2FF; --accent-ink:#141531;
-    --accent-soft:#232642; --ok:#7FD0A8;
-    --good:#7FD0A8; --good-soft:#15291F;
-    --warn:#E8A07A; --warn-soft:#2B1D16;
-    --cat-spark-bg:#2C2317;    --cat-spark-fg:#EBC489;   --cat-spark-a:#C9913F; --cat-spark-b:#8A5522;
-    --cat-mirror-bg:#221D3C;   --cat-mirror-fg:#C3B6F7;  --cat-mirror-a:#7A67D6; --cat-mirror-b:#4A32A0;
-    --cat-bridge-bg:#2C1B24;   --cat-bridge-fg:#F0A9BA;  --cat-bridge-a:#C96A7C; --cat-bridge-b:#8E3049;
-    --cat-compass-bg:#122B27;  --cat-compass-fg:#8FD6C9; --cat-compass-a:#4E9C8E; --cat-compass-b:#146457;
-  }
-}
-*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{
-  margin:0;background:var(--app-bg);color:var(--text);font-size:17px;line-height:1.5;
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
-  -webkit-font-smoothing:antialiased;overflow-x:hidden;
-}
-button{font:inherit;color:inherit;background:none;border:none;padding:0;cursor:pointer}
-:focus-visible{outline:2.5px solid var(--accent);outline-offset:3px;border-radius:8px}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:1ms!important}}
+</script>
 
-.wrap{max-width:var(--col);margin:0 auto;padding:0 16px calc(40px + env(safe-area-inset-bottom))}
-.screen{animation:fade .25s cubic-bezier(.2,.8,.2,1)}
-@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-[hidden]{display:none!important}
-
-/* ---------- chrome ---------- */
-.bar{position:sticky;top:0;z-index:20;background:var(--app-bg);padding-top:calc(12px + env(safe-area-inset-top))}
-.bar .inner{max-width:var(--col);margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:12px}
-.brand{font-size:15px;font-weight:700;letter-spacing:-.02em}
-.brand span{font-weight:600;color:var(--muted);font-size:11px;display:block;letter-spacing:0}
-.step{margin-left:auto;font-size:12.5px;font-weight:650;color:var(--muted);font-variant-numeric:tabular-nums}
-.track{height:4px;border-radius:99px;background:var(--line);margin:10px 16px 0;max-width:var(--col);
-  margin-left:auto;margin-right:auto}
-.track i{display:block;height:100%;border-radius:99px;background:var(--accent);width:0;transition:width .4s cubic-bezier(.2,.8,.2,1)}
-
-/* ---------- typography ---------- */
-h1{font-size:26px;line-height:1.2;letter-spacing:-.025em;font-weight:700;margin:0}
-h2{font-size:21px;line-height:1.25;letter-spacing:-.02em;font-weight:650;margin:0}
-p{margin:0}
-.lede{color:var(--muted);font-size:15.5px;line-height:1.5;margin-top:10px}
-.tiny{font-size:12.5px;color:var(--muted);line-height:1.45}
-
-/* ---------- the card ---------- */
-.post{background:var(--post);border:1px solid var(--line);border-radius:20px;overflow:hidden;
-  box-shadow:0 1px 2px rgba(25,27,41,.04),0 10px 30px rgba(25,27,41,.06);margin-top:16px}
-@media (prefers-color-scheme:dark){.post{box-shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px rgba(0,0,0,.4)}}
-.head{display:flex;align-items:center;gap:10px;padding:12px 14px}
-.avatar{width:36px;height:36px;border-radius:50%;flex:none;display:grid;place-items:center;
-  color:#fff;font-weight:700;font-size:15px;box-shadow:0 0 0 2px var(--post),0 0 0 3.5px var(--ring,var(--accent))}
-.who{min-width:0;flex:1}
-.who b{display:flex;align-items:center;gap:4px;font-size:14px;font-weight:650}
-.who b svg{width:13px;height:13px;color:var(--accent);flex:none}
-.who>span{display:block;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tag{font-weight:700}
-.media{padding:22px 18px;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
-.illus{height:62px;margin-bottom:14px;display:flex;align-items:center;opacity:.9}
-.illus svg{height:100%;width:auto;max-width:100%}
-.il .m{fill:currentColor;opacity:.15;stroke:none}
-.il .s{fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
-.il .d{fill:currentColor;stroke:none;opacity:.8}
-.il .f{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;opacity:.35}
-.media h2{margin-bottom:8px;font-size:clamp(21px,5.6vw,25px)}
-.setup{font-size:15px;line-height:1.45;opacity:.78;margin-bottom:16px}
-
-/* ---------- the blocks that do the teaching ---------- */
-.b{margin-bottom:12px}
-.b:last-child{margin-bottom:0}
-.b .lab{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px;opacity:.85}
-
-/* what the AI produced */
-.b-ai{background:var(--post);border:1px solid var(--line);border-left:3px solid var(--muted);
-  border-radius:10px;padding:12px 14px}
-.b-ai .who{display:flex;align-items:center;gap:6px;font-size:10.5px;font-weight:700;
-  letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
-.b-ai .who svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.b-ai p{font-size:15px;line-height:1.5;font-style:italic}
-
-/* the reality, set against it */
-.b-check{display:flex;gap:10px;align-items:flex-start;background:var(--warn-soft);
-  border-radius:10px;padding:12px 14px}
-.b-check .ic{width:19px;height:19px;flex:none;border-radius:50%;background:var(--warn);
-  display:grid;place-items:center;margin-top:1px}
-.b-check .ic svg{width:12px;height:12px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round}
-.b-check p{font-size:15px;line-height:1.48}
-
-/* do / don't */
-.b-good,.b-bad{border-radius:11px;padding:12px 14px}
-.b-good{background:var(--good-soft)}
-.b-bad{background:var(--warn-soft)}
-.b-good .lab{color:var(--good)}
-.b-bad .lab{color:var(--warn)}
-.b-good ul,.b-bad ul{margin:0;padding:0;list-style:none}
-.b-good li,.b-bad li{display:flex;gap:9px;align-items:flex-start;font-size:15px;line-height:1.45;margin-bottom:6px}
-.b-good li:last-child,.b-bad li:last-child{margin-bottom:0}
-.b-good li::before{content:"✓";color:var(--good);font-weight:800;flex:none;font-size:14px;line-height:1.5}
-.b-bad li::before{content:"✕";color:var(--warn);font-weight:800;flex:none;font-size:13px;line-height:1.6}
-
-/* numbered micro-steps */
-.b-steps ol{margin:0;padding:0;list-style:none;counter-reset:s}
-.b-steps li{counter-increment:s;display:flex;gap:11px;align-items:flex-start;
-  font-size:15px;line-height:1.45;margin-bottom:10px}
-.b-steps li:last-child{margin-bottom:0}
-.b-steps li::before{content:counter(s);flex:none;width:22px;height:22px;border-radius:7px;
-  background:currentColor;color:var(--post);font-size:12px;font-weight:700;
-  display:grid;place-items:center;margin-top:1px}
-
-/* sentences a teacher can actually say */
-.b-say .line{background:var(--post);border:1px solid var(--line);border-radius:12px;
-  padding:11px 13px;margin-bottom:8px;font-size:15px;line-height:1.45;position:relative}
-.b-say .line:last-child{margin-bottom:0}
-.b-say .line::before{content:"";position:absolute;left:13px;bottom:-5px;width:9px;height:9px;
-  background:var(--post);border-right:1px solid var(--line);border-bottom:1px solid var(--line);
-  transform:rotate(45deg)}
-.b-avoid{display:flex;gap:9px;align-items:flex-start;font-size:14px;line-height:1.45;
-  padding:11px 13px;border-radius:10px;background:var(--warn-soft)}
-.b-avoid b{color:var(--warn);flex:none;font-weight:700}
-
-/* a worked solution */
-.b-work{background:var(--post);border:1px solid var(--line);border-radius:11px;padding:6px 0;overflow:hidden}
-.b-work .row{display:flex;gap:12px;align-items:center;padding:9px 14px;
-  font-size:15.5px;font-variant-numeric:tabular-nums}
-.b-work .row+.row{border-top:1px solid var(--line-soft)}
-.b-work .n{font-size:11px;font-weight:700;color:var(--muted);width:12px;flex:none}
-.b-note{font-size:15px;line-height:1.48}
-
-/* tap to find out */
-.reveal-btn{width:100%;min-height:50px;border:1.5px dashed var(--line);border-radius:12px;
-  background:transparent;color:inherit;font-size:14.5px;font-weight:650;
-  display:flex;align-items:center;justify-content:center;gap:8px;transition:all var(--t)}
-.reveal-btn:hover{border-color:currentColor}
-.reveal-btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.hidden-part{display:none}
-.hidden-part.open{display:block;animation:fade .3s cubic-bezier(.2,.8,.2,1)}
-
-/* the closing line */
-.away{display:flex;gap:10px;align-items:flex-start;margin-top:14px;padding-top:13px;
-  border-top:1px solid rgba(25,27,41,.09)}
-.away .ic{width:20px;height:20px;flex:none;margin-top:1px}
-.away .ic svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.away p{font-size:15px;line-height:1.48;font-weight:550}
-
-.card[data-cat="Spark"]   .media{background:var(--cat-spark-bg)}
-.card[data-cat="Mirror"]  .media{background:var(--cat-mirror-bg)}
-.card[data-cat="Bridge"]  .media{background:var(--cat-bridge-bg)}
-.card[data-cat="Compass"] .media{background:var(--cat-compass-bg)}
-.card[data-cat="Spark"]   .avatar{background:linear-gradient(135deg,var(--cat-spark-a),var(--cat-spark-b));--ring:var(--cat-spark-a)}
-.card[data-cat="Mirror"]  .avatar{background:linear-gradient(135deg,var(--cat-mirror-a),var(--cat-mirror-b));--ring:var(--cat-mirror-a)}
-.card[data-cat="Bridge"]  .avatar{background:linear-gradient(135deg,var(--cat-bridge-a),var(--cat-bridge-b));--ring:var(--cat-bridge-a)}
-.card[data-cat="Compass"] .avatar{background:linear-gradient(135deg,var(--cat-compass-a),var(--cat-compass-b));--ring:var(--cat-compass-a)}
-.card[data-cat="Spark"]   .tag,.card[data-cat="Spark"]   .illus,.card[data-cat="Spark"]   .blk .lab{color:var(--cat-spark-fg)}
-.card[data-cat="Mirror"]  .tag,.card[data-cat="Mirror"]  .illus,.card[data-cat="Mirror"]  .blk .lab{color:var(--cat-mirror-fg)}
-.card[data-cat="Bridge"]  .tag,.card[data-cat="Bridge"]  .illus,.card[data-cat="Bridge"]  .blk .lab{color:var(--cat-bridge-fg)}
-.card[data-cat="Compass"] .tag,.card[data-cat="Compass"] .illus,.card[data-cat="Compass"] .blk .lab{color:var(--cat-compass-fg)}
-
-/* ---------- the one question ---------- */
-.ask{padding:16px 14px}
-.ask .q{font-size:15px;font-weight:650;margin-bottom:11px;line-height:1.35}
-.opts{display:flex;flex-direction:column;gap:8px}
-.opt{display:flex;align-items:center;gap:11px;width:100%;text-align:left;min-height:52px;
-  padding:11px 13px;border-radius:12px;border:1.5px solid var(--line);background:var(--app-bg);
-  font-size:15px;line-height:1.3;transition:all var(--t)}
-.opt:hover{border-color:var(--accent)}
-.opt .dot{width:18px;height:18px;border-radius:50%;flex:none;position:relative;
-  border:2px solid var(--muted);opacity:.55;transition:all var(--t)}
-.opt.on{border-color:var(--accent);background:var(--accent-soft);font-weight:600}
-.opt.on .dot{background:var(--accent);border-color:var(--accent);opacity:1}
-.opt.on .dot::after{content:"";position:absolute;inset:4px;border-radius:50%;background:var(--post)}
-
-/* ---------- buttons ---------- */
-.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:54px;
-  padding:14px 18px;border-radius:14px;background:var(--accent);color:var(--accent-ink);
-  font-size:16.5px;font-weight:650;transition:opacity var(--t),transform var(--t)}
-.btn:hover{opacity:.93}
-.btn:active{transform:scale(.99)}
-.btn[disabled]{opacity:.4;cursor:default}
-.btn.ghost{background:transparent;color:var(--muted);border:1px solid var(--line);font-weight:550}
-
-/* ---------- consent ---------- */
-.consent{background:var(--post);border:1px solid var(--line);border-radius:18px;padding:20px 18px;margin-top:18px}
-.consent p{font-size:15.5px;line-height:1.58}
-.consent p+p{margin-top:12px}
-.what{background:var(--accent-soft);border-radius:14px;padding:14px 16px;margin-top:16px}
-.what ul{margin:8px 0 0;padding-left:20px;font-size:14.5px;line-height:1.55}
-.what li{margin-bottom:3px}
-.what b{font-size:13px;letter-spacing:.06em;text-transform:uppercase}
-
-/* ---------- survey ---------- */
-.qblock{background:var(--post);border:1px solid var(--line);border-radius:16px;padding:16px 15px;margin-top:14px}
-.qblock .qn{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.08em;margin-bottom:6px}
-.qblock .qt{font-size:16px;font-weight:650;line-height:1.35;margin-bottom:12px}
-.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
-.scale button{min-height:52px;border-radius:12px;border:1.5px solid var(--line);background:var(--app-bg);
-  font-size:16px;font-weight:650;transition:all var(--t)}
-.scale button:hover{border-color:var(--accent)}
-.scale button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.scale-ends{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin-top:7px}
-textarea{width:100%;min-height:130px;padding:14px;border:1.5px solid var(--line);border-radius:14px;
-  background:var(--app-bg);color:var(--text);font:inherit;font-size:16px;line-height:1.5;resize:vertical}
-textarea:focus{border-color:var(--accent);outline:none}
-
-/* ---------- done ---------- */
-.done{text-align:center;padding:12vh 0 0}
-.done .mark{width:72px;height:72px;border-radius:50%;background:var(--ok);margin:0 auto 22px;display:grid;place-items:center}
-.done .mark svg{width:36px;height:36px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-
-.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,14px);z-index:60;
-  max-width:calc(100% - 36px);padding:12px 18px;border-radius:13px;background:var(--text);color:var(--app-bg);
-  font-size:14.5px;opacity:0;pointer-events:none;transition:all var(--t);text-align:center}
-.toast.show{opacity:1;transform:translate(-50%,0)}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.foot{text-align:center;margin-top:22px}
-</style>
+<link rel="stylesheet" href="/educator-ai-literacy-teacher-training-research-shenoy-saarela/style.css">
 </head>
 <body>
 
-<header class="bar">
+<!-- ===================== top bar ===================== -->
+<header class="bar" id="bar">
   <div class="inner">
-    <span class="brand">Oppija AI<span id="brandsub">Research study</span></span>
-    <span class="step" id="step"></span>
+    <a class="brand" href="/" aria-label="Oppija home">
+      <span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7z"/></svg></span>
+      <div>Oppija<span>Educator AI literacy</span></div>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#evidence">Evidence</a>
+      <a href="#framework">Framework</a>
+      <a href="/educator-ai-literacy-teacher-training-research-shenoy-saarela/researchers/">Who we are</a>
+      <a href="#research">Papers</a>
+    </nav>
+    <button class="share" id="shareBtn" aria-label="Share this page" title="Share">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg>
+    </button>
   </div>
-  <div class="track"><i id="track"></i></div>
 </header>
 
-<main class="wrap" id="main"></main>
-<footer class="wrap" style="padding-top:8px">
-  <p class="tiny" style="text-align:center">Built on peer-reviewed research on <a href="/educator-ai-literacy-teacher-training-research-shenoy-saarela/" style="color:inherit;text-decoration:underline">educator AI literacy</a> by Shenoy &amp; Saarela, University of Jyväskylä.</p>
+<main>
+
+<!-- ===================== hero ===================== -->
+<section class="hero">
+  <div class="wrap">
+    <div class="kicker">Research · University of Jyväskylä, Finland</div>
+    <h1>Educator AI literacy, grounded in evidence</h1>
+    <p class="lede">What teachers need to know about AI, why they adopt or resist it, and what actually changes classroom practice. Peer-reviewed research by <strong>Prashanth Shenoy</strong> and <strong>Dr Mirka Saarela</strong>, and a direct line to the people who did it.</p>
+    <div class="by">
+      <span class="chip"><i aria-hidden="true"></i>HUMBLE research group</span>
+      <span class="chip">Research Council of Finland funding</span>
+      <span class="chip">Finland · India · Europe</span>
+    </div>
+    <div class="cta-row">
+      <button class="btn primary" data-open-sheet data-kind="question">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+        Ask the researchers a question
+      </button>
+      <a class="btn ghost" href="#evidence">See what the evidence says</a>
+    </div>
+
+    <div class="stats" aria-label="Key figures">
+      <div class="stat"><b>15,919</b><span>teachers across 19 countries in our meta-analysis of AI adoption</span></div>
+      <div class="stat"><b>38</b><span>empirical studies reviewed on why teachers accept or resist AI</span></div>
+      <div class="stat"><b>5 × 4</b><span>competency domains and developmental stages in the GenAI-TPD framework</span></div>
+      <div class="stat"><b>20</b><span>programmes analysed to see what makes generative AI training work</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== evidence ===================== -->
+<section class="sec" id="evidence">
+  <div class="wrap">
+    <div class="kicker">What the evidence says</div>
+    <h2>Four findings that should shape any teacher AI programme</h2>
+    <p class="intro">From our systematic reviews, meta-analysis and hands-on teacher workshops. Swipe through on a phone.</p>
+  </div>
+  <div class="wrap">
+    <div class="rail" role="list">
+      <article class="card" role="listitem">
+        <div class="num">Finding 1</div>
+        <h3>Short training works when it is structured</h3>
+        <div class="figure">d = 0.91<small>AI literacy gain</small></div>
+        <p>A brief, well-designed prompt-engineering clinic raised teachers' AI literacy by a large effect and cut technology anxiety (d = 0.56). The first developmental stage, Exploration, is about 6–10 hours, and that is where the evidence for immediate gains is strongest.</p>
+        <div class="src">Effect sizes from Dávila-Morán et al. (2025), as synthesised in Shenoy &amp; Saarela (2026), Discover Education.</div>
+      </article>
+      <article class="card" role="listitem">
+        <div class="num">Finding 2</div>
+        <h3>Prompt engineering and critical evaluation are the gaps most programmes leave open</h3>
+        <p>Only a minority of the programmes we reviewed taught prompt engineering explicitly, and only about a third gave guidance on critically evaluating AI output. Yet hallucination and confident error are the risks teachers report most. Both belong in the timetable as timed, hands-on modules.</p>
+        <div class="src">Shenoy &amp; Saarela (2026), Discover Education; teacher-reported risks in Lan et al. (2025) and Zhai (2024).</div>
+      </article>
+      <article class="card" role="listitem">
+        <div class="num">Finding 3</div>
+        <h3>Over-reliance is a design problem</h3>
+        <p>Judge first, then ask AI. Hunt for seeded errors. Work in peer pairs. These three principles are the ones the evidence links to teachers staying pedagogically independent, and they can be built into any programme.</p>
+        <div class="src">Synthesis in Shenoy &amp; Saarela (2026); primary evidence in Wei et al. (2025) and Yurdunkulu et al. (2025).</div>
+      </article>
+      <article class="card" role="listitem">
+        <div class="num">Finding 4</div>
+        <h3>Ethics is a competency, not a slide</h3>
+        <p>Only a small minority of programmes offer teachers a structured ethical framework, despite UNESCO (2023) and OECD guidance. The programmes that work end with each teacher holding a draft classroom AI-use policy they wrote themselves.</p>
+        <div class="src">Shenoy &amp; Saarela (2026), Discover Education; Saarela &amp; Shenoy (2026), IEEE ICHORA.</div>
+      </article>
+    </div>
+
+    <blockquote class="quote">
+      <p>“Cognitive laziness is not an inevitable consequence of GenAI access but a designable risk.”</p>
+      <cite>Shenoy &amp; Saarela (2026), <em>A critical review and actionable framework for integrating generative AI into teacher professional development</em>, Discover Education</cite>
+    </blockquote>
+
+    <div class="grid two" style="margin-top:14px">
+      <article class="card">
+        <div class="num">Why teachers adopt or resist AI</div>
+        <p>Across 38 studies and 15,919 teachers in 19 countries, perceived usefulness and ease of use do predict intention to use AI. But the picture underneath is more interesting: <strong>AI literacy and trust come first</strong>, as preconditions for a teacher judging AI useful at all, and acceptance shifts from a functional question to one of professional identity. Predicting adoption needs variables beyond the classic Technology Acceptance Model.</p>
+        <div class="src">Shenoy &amp; Saarela (2026), Artificial Intelligence Review. PRISMA systematic review and meta-analysis.</div>
+      </article>
+      <article class="card">
+        <div class="num">Mentors beat chatbots</div>
+        <p>In the studies we reviewed, teachers paired with experienced mentors outperformed those working solely with ChatGPT. Human–AI partnership models, peer pairs and a shared repository of prompts and strategies are what turn a workshop into a change in practice.</p>
+        <div class="src">Shenoy &amp; Saarela (2026), Discover Education: social and reflective affordances of GenAI in teacher development.</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== try it ===================== -->
+<section class="sec" id="try">
+  <div class="wrap">
+    <div class="kicker">Try it yourself</div>
+    <h2>Three things we ask every teacher to do</h2>
+    <p class="intro">Ninety seconds. No score is kept anywhere but on your screen.</p>
+    <div class="quiz" id="quiz">
+      <div class="qdots" aria-hidden="true"><i></i><i></i><i></i></div>
+
+      <div class="qi">
+        <div class="qlab">1 · True or false</div>
+        <h3>A well-structured programme of 6–10 hours can produce a measurable improvement in teachers' AI literacy.</h3>
+        <div class="opts">
+          <button class="opt" data-ok="1">True</button>
+          <button class="opt" data-ok="0">False, it takes a semester at least</button>
+        </div>
+        <div class="qfb" hidden><b></b>In a brief prompt-engineering clinic the effect on AI literacy was large (d = 0.91) and technology anxiety fell (d = 0.56). The condition is structure: hands-on, on teachers' own lessons, measured before and after. That is Stage 1 of the framework.</div>
+      </div>
+
+      <div class="qi" hidden>
+        <div class="qlab">2 · Spot the error</div>
+        <h3>An AI assistant wrote these four lines for a Year 7 worksheet. One is wrong. Tap it.</h3>
+        <div class="ai"><div class="who">AI output</div>
+          <div class="opts">
+            <button class="line" data-err="0"><i>1</i><span>Finland declared independence in 1917.</span></button>
+            <button class="line" data-err="1"><i>2</i><span>Helsinki became the capital of Finland in 1912.</span></button>
+            <button class="line" data-err="0"><i>3</i><span>Finland has two national languages, Finnish and Swedish.</span></button>
+            <button class="line" data-err="0"><i>4</i><span>Finland joined the European Union in 1995.</span></button>
+          </div>
+        </div>
+        <div class="qfb" hidden><b></b>Helsinki became the capital in 1812, a full century earlier. Specific, confident, plausible and wrong: that is what a hallucination looks like inside a worksheet. “Judge first, then ask AI” is the habit that catches it, and it is teachable in an afternoon.</div>
+      </div>
+
+      <div class="qi" hidden>
+        <div class="qlab">3 · One answer</div>
+        <h3>Across the studies we reviewed, which risk did teachers raise most often?</h3>
+        <div class="opts">
+          <button class="opt" data-ok="0">AI replacing teachers</button>
+          <button class="opt" data-ok="1">AI presenting false information confidently</button>
+          <button class="opt" data-ok="0">The cost of licences</button>
+          <button class="opt" data-ok="0">Students' handwriting getting worse</button>
+        </div>
+        <div class="qfb" hidden><b></b>Confident error. Which is why critical evaluation is a timed, hands-on module in our programmes rather than a warning slide. (Teacher-reported concerns in Lan et al., 2025 and Zhai, 2024; synthesised in Shenoy &amp; Saarela, 2026.)</div>
+      </div>
+
+      <div class="qbar"><button class="btn primary qnext" hidden>Next</button></div>
+
+      <div class="qresult" hidden>
+        <div class="qscore">0 of 3</div>
+        <p class="qmsg"></p>
+        <div class="cta-row">
+          <button class="btn primary" data-open-sheet data-kind="training">Want this for your staff?</button>
+          <button class="btn ghost qagain">Try again</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== framework ===================== -->
+<section class="sec" id="framework">
+  <div class="wrap">
+    <div class="kicker">The GenAI-TPD framework</div>
+    <h2>Five competency domains. Four developmental stages. Observable indicators.</h2>
+    <p class="intro">Educator AI literacy described as something you can plan, teach and measure, rather than a vague aspiration. Tap a domain.</p>
+
+    <div class="domains">
+      <details class="dom">
+        <summary><span class="code">TF</span>Technical Fluency<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="body">Role–task–context–format prompting, iterative refinement, and knowing how generative models work well enough to predict when and why they fail. Observable as the quality of a teacher's own subject-specific prompt library.</div>
+      </details>
+      <details class="dom">
+        <summary><span class="code">PI</span>Pedagogical Integration<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="body">Redesigning real, upcoming lessons with AI support, aligned to curriculum objectives, with teacher judgement kept in the loop for assessment, differentiation and feedback. Observable through a lesson-plan rubric.</div>
+      </details>
+      <details class="dom">
+        <summary><span class="code">CE</span>Critical Evaluation<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="body">Finding hallucinations, factual errors and bias in AI-generated materials for your own subject; fact-checking routines; the “judge first, then ask AI” protocol; teaching students to verify. Observable as an error-detection rate.</div>
+      </details>
+      <details class="dom">
+        <summary><span class="code">ER</span>Ethical Reasoning<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="body">UNESCO and OECD principles applied to a real school: data privacy and age limits, academic integrity, bias, transparency with students and parents. Observable as a teacher's own one-page classroom AI-use policy.</div>
+      </details>
+      <details class="dom">
+        <summary><span class="code">CP</span>Collaborative Practice<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="body">Peer review, gallery walks, a shared prompt-and-strategy repository, and an implementation plan each teacher owns. The domain that decides whether anything survives the first week back in class.</div>
+      </details>
+    </div>
+
+    <div class="stages" aria-label="Developmental stages">
+      <div class="stage"><div class="n">1</div><div><em>Stage 1 · about 6–10 hours</em><b>Exploration</b><span>Structured first contact. Where short, intensive training shows its largest immediate gains.</span></div></div>
+      <div class="stage"><div class="n">2</div><div><em>Stage 2 · 6–12 weeks</em><b>Integration</b><span>AI used in real lessons, with the teacher's judgement explicitly in the loop.</span></div></div>
+      <div class="stage"><div class="n">3</div><div><em>Stage 3</em><b>Critical Reflection</b><span>Reviewing what AI did to planning, assessment and student thinking, with evidence from the classroom.</span></div></div>
+      <div class="stage"><div class="n">4</div><div><em>Stage 4 · continuous</em><b>Peer Exchange</b><span>Teachers teaching teachers. Practice becomes institutional rather than individual.</span></div></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== from Finland ===================== -->
+<section class="fi" id="finland">
+  <div class="wrap">
+    <div class="kicker"><span class="flag" aria-hidden="true"></span>From Finland</div>
+    <h2>Two Finnish words we work by</h2>
+    <p class="intro">Our university is in Jyväskylä, in central Finland. Two words from the language explain how we think about teachers and AI.</p>
+    <div class="fi-grid">
+      <div class="fi-card">
+        <div class="word">Oppija <small>noun</small></div>
+        <div class="ipa">/ˈopːijɑ/ · “a learner”</div>
+        <p>Finnish keeps a separate word for someone enrolled somewhere, <em>opiskelija</em>. An <em>oppija</em> is anyone in the act of learning, whatever their age or title. The moment AI arrives in a classroom, the teacher becomes an oppija again. We named the project for that moment.</p>
+      </div>
+      <div class="fi-card">
+        <div class="word">Sisu <small>noun</small></div>
+        <div class="ipa">/ˈsisu/ · “quiet, steady determination”</div>
+        <p>Often translated as grit, but calmer: the resolve to keep going once the first workshop's enthusiasm has faded. Changing classroom practice is a 6–12-week sisu problem, not a one-afternoon inspiration problem. The framework is built for the weeks after the applause.</p>
+      </div>
+    </div>
+    <p class="fi-note">We work from a country whose schools and teacher education are among the most studied in the world, where every class teacher holds a research-based master's degree and is trusted as a professional. We do not claim Finland has AI in education solved; nobody does. We bring its habits: trust teachers, measure what matters, and keep things simple enough to survive a Tuesday.</p>
+  </div>
+</section>
+
+<!-- ===================== working with institutions ===================== -->
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="kicker">Working with institutions</div>
+    <h2>From a paper to a staffroom</h2>
+    <p class="intro">We do not sell a product. We research what works, and we work alongside the people responsible for making it happen in their own schools and systems.</p>
+
+    <div class="leaders">
+      <p><b>Shenoy and Saarela work with school principals, heads of teaching and learning, and institutional leaders in Finland, India and across Europe</b> to make educator AI literacy a planned, measured competency in their organisations rather than an afterthought. Most of these conversations began the same way: someone read one of the papers and wrote to us.</p>
+    </div>
+
+    <div class="audience" aria-label="Who this is for">
+      <span class="chip">School principals</span>
+      <span class="chip">Heads of teaching &amp; learning</span>
+      <span class="chip">Erasmus+ coordinators</span>
+      <span class="chip">Teacher-training institutes</span>
+      <span class="chip">Ministries &amp; education authorities</span>
+      <span class="chip">Fellow researchers</span>
+    </div>
+
+    <h3 style="margin-top:24px">What working together usually looks like</h3>
+    <div class="steps">
+      <div class="step"><i>1</i><div><b>A conversation about your situation</b><span>Your subjects, year groups, policies, worries and what you have already tried. Often this is all that is needed.</span></div></div>
+      <div class="step"><i>2</i><div><b>A needs-analysis call with your teaching staff</b><span>So that every exercise is built on your teachers' own upcoming lessons, not generic examples.</span></div></div>
+      <div class="step"><i>3</i><div><b>A programme mapped onto the framework</b><span>Typically Stage 1 Exploration as a short intensive, then online follow-ups at Stages 2 and 4. Hands-on, in pairs, on your teachers' own material.</span></div></div>
+      <div class="step"><i>4</i><div><b>Measurement, not a satisfaction survey</b><span>Pre- and post-measures of prompt quality, error-detection rate and lesson-plan quality, and a written impact report your board or funder can use.</span></div></div>
+      <div class="step"><i>5</i><div><b>Optionally, a joint case study</b><span>If your context is one the framework needs testing in, we publish together. Your school becomes part of the evidence base.</span></div></div>
+    </div>
+    <p class="tiny" style="margin-top:12px">Invited-expert work is commonly supported through Erasmus+ KA122 and similar schemes. We are happy to help you think through what is feasible.</p>
+  </div>
+</section>
+
+<!-- ===================== papers ===================== -->
+<section class="sec" id="research">
+  <div class="wrap">
+    <div class="kicker">The research</div>
+    <h2>Selected peer-reviewed work</h2>
+    <p class="intro">Each is open to read via its DOI. One line on why it matters if you run a school or a system.</p>
+    <div class="grid">
+      <a class="paper" href="https://doi.org/10.1007/s44217-026-01579-7" target="_blank" rel="noopener">
+        <div class="venue">Discover Education · 2026 <span class="pill">Open access</span></div>
+        <h3>A critical review and actionable framework for integrating generative AI into teacher professional development</h3>
+        <p class="why">The GenAI-TPD framework. Twenty studies from 2023–2025 analysed; five competency domains and four stages with observable indicators you can build a programme and an evaluation around.</p>
+        <div class="doi">doi:10.1007/s44217-026-01579-7</div>
+      </a>
+      <a class="paper" href="https://doi.org/10.1007/s10462-026-11736-x" target="_blank" rel="noopener">
+        <div class="venue">Artificial Intelligence Review · 2026</div>
+        <h3>Explaining teacher adoption of AI through the technology acceptance model: a meta-analysis and systematic review</h3>
+        <p class="why">Thirty-eight studies, 15,919 teachers, 19 countries. Why usefulness alone will not get your staff to adopt AI, and what has to come first.</p>
+        <div class="doi">doi:10.1007/s10462-026-11736-x</div>
+      </a>
+      <a class="paper" href="https://doi.org/10.1109/ICHORA69329.2026.11536988" target="_blank" rel="noopener">
+        <div class="venue">IEEE ICHORA · 2026</div>
+        <h3>From post-hoc regulation to runtime governance: ethics and explainability in AI-driven education</h3>
+        <p class="why">What a school's AI policy should ask of the tools it buys: ethics and transparency built into how the system behaves, not only audited afterwards.</p>
+        <div class="doi">doi:10.1109/ICHORA69329.2026.11536988</div>
+      </a>
+      <div class="paper" style="cursor:default">
+        <div class="venue">IEEE ACDSA · 2027 <span class="pill soon">Accepted</span></div>
+        <h3>Advancing AI literacy among educators in the Global South: evidence from a generative AI intervention in India</h3>
+        <p class="why">What happened when the framework met real teachers in India. Evidence from a hands-on intervention, for anyone working outside the well-resourced contexts most research describes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== people ===================== -->
+<section class="sec" id="people">
+  <div class="wrap">
+    <div class="kicker">The researchers</div>
+    <h2>Who we are</h2>
+    <div class="grid" style="margin-top:14px">
+      <a class="rlink" href="/educator-ai-literacy-teacher-training-research-shenoy-saarela/researchers/"><span class="avatar" style="background:#3A3F9E">PS</span><div><b>Prashanth Shenoy</b><span>Educator AI literacy, teacher adoption of AI, hands-on interventions in Finland and India</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a>
+      <a class="rlink" href="/educator-ai-literacy-teacher-training-research-shenoy-saarela/researchers/"><span class="avatar" style="background:#1C7A6B">MS</span><div><b>Dr Mirka Saarela</b><span>AI ethics, explainability and governance in education; co-author of the GenAI-TPD framework</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a>
+    </div>
+    <p class="tiny" style="margin-top:12px"><a href="/educator-ai-literacy-teacher-training-research-shenoy-saarela/researchers/">Who we are →</a> · HUMBLE research group, University of Jyväskylä, Finland. Funded by the Research Council of Finland.</p>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="kicker">Common questions</div>
+    <h2>What leaders ask us</h2>
+    <div style="margin-top:12px">
+      <details class="faq"><summary>What is educator AI literacy?</summary><div class="a">The set of competencies a teacher needs to use, judge and govern AI in their own classroom. We describe it as five domains, Technical Fluency, Pedagogical Integration, Critical Evaluation, Ethical Reasoning and Collaborative Practice, developed over four stages from Exploration to Peer Exchange. It is not the same as knowing how to use ChatGPT.</div></details>
+      <details class="faq"><summary>How long should AI training for teachers be?</summary><div class="a">Shorter than most people fear, and longer than a one-off. A structured 6–10 hour Exploration stage produces measurable gains in AI literacy and reduced anxiety. Lasting change in practice needs the Integration stage of 6–12 weeks in real lessons, plus follow-up. Two intensive days with two online follow-ups is a common and defensible design.</div></details>
+      <details class="faq"><summary>Our teachers are sceptical. Is that a problem?</summary><div class="a">It is normal and, handled well, useful. Our meta-analysis shows adoption depends on AI literacy and trust before usefulness, and that teachers evaluate AI partly as a question of professional identity. Programmes that start with critical evaluation, letting teachers find AI's errors themselves, tend to earn more trust than programmes that start with enthusiasm.</div></details>
+      <details class="faq"><summary>Will teachers become dependent on AI?</summary><div class="a">Only if the programme lets them. Judge first, then ask AI; seeded-error hunts; peer pairs. These are the design features the evidence links to teachers staying pedagogically independent, and they are cheap to build in.</div></details>
+      <details class="faq"><summary>Do we need an AI policy before we train staff?</summary><div class="a">Train first, with policy as an output. Each teacher drafting a one-page classroom AI-use policy during training produces a better institutional policy than a document written in the office, because the people who must live with it wrote it.</div></details>
+      <details class="faq"><summary>Why researchers from Finland?</summary><div class="a">Finland's schools and teacher education are among the most studied anywhere, and the system runs on trusting teachers as research-trained professionals. That is the stance we bring to AI: teachers as judges of tools, not operators of them. We are careful not to overclaim. No country has AI in education solved, and our own evidence comes from Finland, India and reviews spanning 19 countries.</div></details>
+      <details class="faq"><summary>How do we show impact to a board or funder?</summary><div class="a">Measure something other than satisfaction. Pre- and post-measures of prompt quality, error-detection rate and a lesson-plan rubric, plus a written impact report, give an Erasmus+ final report or a board far stronger evidence than a feedback form.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== big CTA ===================== -->
+<section class="wrap">
+  <div class="ask" id="contact">
+    <h2>Tell us the challenge you are facing</h2>
+    <p>A policy you are unsure about, staff who are anxious or over-enthusiastic, a funder asking for evidence, a programme you want a second opinion on. We read every message and reply personally.</p>
+    <div class="cta-row" style="justify-content:center;margin-top:0">
+      <button class="btn primary" data-open-sheet data-kind="challenge">Describe your challenge</button>
+      <button class="btn ghost" data-open-sheet data-kind="question">Ask a question</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Prashanth Shenoy &amp; Dr Mirka Saarela · Faculty of Information Technology, University of Jyväskylä, Finland.<br>
+    Oppija: evidence on educator AI literacy, and <a href="/study/">a research study</a> for teachers built on it.</p>
+    <p style="margin-top:8px">No account, no cookies, no tracking. This page makes no network requests after it loads. Your message is sent from your own email app.</p>
+  </div>
 </footer>
+
+<!-- ===================== app-like dock ===================== -->
+<div class="dock" id="dock">
+  <div class="inner">
+    <button class="btn primary" data-open-sheet data-kind="question">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+      Ask the researchers
+    </button>
+    <a class="btn ghost" href="#research">Papers</a>
+  </div>
+</div>
+
+<!-- ===================== bottom sheet: message composer ===================== -->
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <div class="grab" aria-hidden="true"></div>
+  <h2 id="sheetTitle">Write to the researchers</h2>
+  <p class="sub">A few lines is enough. We will reply from our university addresses.</p>
+  <form id="askForm" novalidate>
+    <div class="seg" role="group" aria-label="What is this about?">
+      <button type="button" data-kind="question" aria-pressed="true">A question</button>
+      <button type="button" data-kind="challenge" aria-pressed="false">A challenge we face</button>
+      <button type="button" data-kind="training" aria-pressed="false">Training for our staff</button>
+      <button type="button" data-kind="research" aria-pressed="false">Research collaboration</button>
+    </div>
+    <div class="field"><label for="fName">Your name</label><input id="fName" name="name" autocomplete="name" required></div>
+    <div class="field"><label for="fRole">Role and institution</label><input id="fRole" name="role" placeholder="e.g. Principal, Lincoln Secondary School, Ireland" autocomplete="organization"></div>
+    <div class="field"><label for="fMsg">Your question or situation</label><textarea id="fMsg" name="message" required placeholder="What is happening, and what would help?"></textarea></div>
+    <div class="actions">
+      <button type="submit" class="btn primary">Open in email app</button>
+      <button type="button" class="btn ghost" id="copyBtn">Copy instead</button>
+    </div>
+    <p class="tiny note">Nothing is stored on this page. The button opens a pre-filled email in your own mail app; if that does not work on your device, “Copy instead” copies the message and our addresses to your clipboard.</p>
+  </form>
+</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script>
-/* ============================================================
-   Oppija AI — teacher study
-   Ten cards, one question each, then a ten-question survey.
-   Plain HTML, CSS and vanilla JS. No build step, no dependencies.
-   ------------------------------------------------------------
-   PASTE YOUR APPS SCRIPT URL HERE. Leave it as it is and every
-   answer is written to the browser console instead, so the app
-   still works end to end for testing.
-   ============================================================ */
 
-const LOG_ENDPOINT = "https://script.google.com/macros/s/AKfycbzOfEnPvjfJx56Y9YS0hNeAejnW1xO0UtRHZ3JE0K4Ck2nyjw2EZnT7l7jmLj45IR3NtQ/exec";
-
-/* ---------- the ten cards ----------------------------------
-   Alternating: AI literacy (Compass) on every odd card.
-
-   Each card SHOWS the thing rather than describing it. A card is
-   a title, an optional one-line setup, a few visual blocks, and
-   one closing line. Block types:
-
-     ai      what the AI produced, in its own box
-     check   the reality, against it
-     bad     a labelled list of what not to do
-     good    a labelled list of what to do
-     steps   numbered micro-steps
-     say     sentences a teacher can actually use
-     avoid   one thing not to do
-     work    a worked solution, one line per row
-     note    a plain line
-
-   revealFrom: n  hides every block from index n behind a tap, so
-   the teacher thinks for a second before seeing the answer.
-   ============================================================ */
-
-const CARDS = [
-
-  { id: "c01", module: "Compass", topic: "Critical AI evaluation", illus: "ref",
-    title: "The reference that doesn't exist",
-    setup: "You ask AI for a source to back up tomorrow's lesson.",
-    revealFrom: 1,
-    body: [
-      { t: "ai", text: "Kumar, R. (2019). Teaching Science in Indian Classrooms. Journal of Educational Practice, 14(3), 88–97." },
-      { t: "check", text: "The journal is real. The author is real. The article was never written." }
-    ],
-    takeaway: "Open the source before you quote it. If it has no link that opens, treat it as not there." },
-
-  { id: "c02", module: "Spark", topic: "Student engagement", illus: "quiet",
-    title: "The quiet child who knew the answer",
-    setup: "The same six hands go up every day. Forty others say nothing.",
-    body: [
-      { t: "steps", label: "Three ways to hear everyone", items: [
-        "Write first. Sixty seconds of silence, no hands.",
-        "Tell your neighbour. Then you ask the pairs, not the person.",
-        "Draw a name. Ask the question first, then draw."
-      ] }
-    ],
-    takeaway: "Any of the three works. The point is that answering stops being a race." },
-
-  { id: "c03", module: "Compass", topic: "AI literacy", illus: "think",
-    title: "Let AI plan. Let students think.",
-    setup: "A worksheet made by AI is fine. Answers copied from AI are not.",
-    body: [
-      { t: "good", label: "Good use", items: [
-        "Practice questions, easiest to hardest",
-        "A second example when yours runs out",
-        "Three ways to word the same question"
-      ] },
-      { t: "bad", label: "Hand this back to the student", items: [
-        "The explaining",
-        "The reasoning",
-        "The answer, in their own words"
-      ] }
-    ],
-    takeaway: "Ask for the material. Never ask for the thinking." },
-
-  { id: "c04", module: "Mirror", topic: "Critical thinking", illus: "error",
-    title: "Can your students spot the mistake?",
-    setup: "Put this on the board. One line is wrong.",
-    revealFrom: 1,
-    body: [
-      { t: "work", lines: ["Solve  3(x + 4) = 21", "3x + 4 = 21", "3x = 17", "x = 17/3"] },
-      { t: "check", text: "Line 2. The 3 was multiplied into x but not into 4. It should read 3x + 12 = 21, so x = 3." }
-    ],
-    takeaway: "Ask what the person was thinking when they made it. That answer teaches more than the correction." },
-
-  { id: "c05", module: "Compass", topic: "Responsible AI use", illus: "detect",
-    title: "This essay sounds like AI",
-    setup: "A detector says 92%. That number is not evidence.",
-    body: [
-      { t: "bad", label: "Not proof", items: [
-        "A detector percentage",
-        "Writing that is suddenly too clean",
-        "A student who writes better in English than they speak"
-      ] },
-      { t: "good", label: "Enough to act on", items: [
-        "Ask them to explain paragraph two out loud",
-        "Look at the drafts and the dates",
-        "One short paragraph, written in front of you"
-      ] }
-    ],
-    takeaway: "Detectors flag second-language writers most of all. Start with a conversation, never a score." },
-
-  { id: "c06", module: "Bridge", topic: "Interpersonal skills", illus: "call",
-    title: "A parent call that builds trust",
-    setup: "Nothing is wrong yet. That is exactly when to call.",
-    body: [
-      { t: "say", items: [
-        "I'm calling with something good first — she's been helping the others at her table.",
-        "One thing I'm watching: homework has come in twice this month.",
-        "Can we try one thing together for two weeks, and I'll call you again?"
-      ] },
-      { t: "avoid", text: "Opening with the problem. The parent stops listening at the first sentence." }
-    ],
-    takeaway: "Good first, one concern, one agreed step. Three sentences, under two minutes." },
-
-  { id: "c07", module: "Compass", topic: "Effective prompting", illus: "task",
-    title: "Give AI a real classroom",
-    setup: "Same tool, same minute, two different results.",
-    body: [
-      { t: "bad", label: "What most teachers type", items: ["Make a lesson on photosynthesis"] },
-      { t: "good", label: "What gets something usable", items: [
-        "Class 7 Science. 35 minutes, 48 students, one blackboard, no printing. Explain photosynthesis for students reading two years below level. Then five questions, easiest first, with answers separately."
-      ] }
-    ],
-    takeaway: "Grade, time, class size, what you actually have in the room. Then say what you want back." },
-
-  { id: "c08", module: "Spark", topic: "Differentiated instruction", illus: "three",
-    title: "Explain it three ways",
-    setup: "One explanation reaches the students who were already with you.",
-    body: [
-      { t: "steps", label: "Ask for the same idea, three doors", items: [
-        "With something they already know — a bus queue, a water tank, a cricket score",
-        "As a picture you can draw in ten seconds on the board",
-        "In plain words, with no subject vocabulary at all"
-      ] }
-    ],
-    takeaway: "Pick the two that fit your class. Check both are correct before you use them." },
-
-  { id: "c09", module: "Compass", topic: "Modelling verification", illus: "wrong",
-    title: "When AI gets a familiar answer wrong",
-    setup: "It will be most confident about the things your students already half-know.",
-    revealFrom: 1,
-    body: [
-      { t: "ai", text: "The Tropic of Cancer passes through five Indian states." },
-      { t: "check", text: "Your atlas says eight. Confidence and correctness are not related." }
-    ],
-    takeaway: "Do this check in front of the class once. One visible error teaches more than ten warnings." },
-
-  { id: "c10", module: "Bridge", topic: "Difficult conversations", illus: "marks",
-    title: "When the marks have fallen",
-    setup: "72, then 58, then 49. The parent already knows something is wrong.",
-    body: [
-      { t: "say", items: [
-        "Her last three tests went 72, 58, 49. I want to understand it with you, not just report it.",
-        "Has anything changed — at home, or in her timetable?",
-        "Shall we each try one thing and speak again in two weeks?"
-      ] },
-      { t: "avoid", text: "“She isn't trying.” You cannot know that, and the family will hear blame." }
-    ],
-    takeaway: "Evidence, then a question, then one small agreement. Never a verdict." }
-];
-
-/* ---------- the one question asked on every card ----------
-   Deliberately identical on all ten. Card-specific options would
-   read better but would make the ten cards impossible to compare,
-   and comparing them is the whole point of this study. */
-
-const ASK = {
-  q: "Would this help you in your everyday classes?",
-  opts: [
-    "Yes — I could use this as it is",
-    "Yes — but I would adapt it first",
-    "Interesting, but not for my classes",
-    "No — this would not help me"
-  ]
-};
-
-/* ---------- the closing survey ---------- */
-
-const SURVEY = [
-  { id: "s01", type: "scale", t: "Overall, how useful were these ten cards to you?",
-    lo: "Not useful", hi: "Very useful" },
-
-  { id: "s02", type: "choice", t: "Which kind of card was most useful to you?",
-    opts: ["Using AI well in teaching", "Engaging students in class",
-           "Checking whether students understood", "Talking to parents and colleagues"] },
-
-  { id: "s03", type: "choice", t: "How often would you realistically open something like this?",
-    opts: ["Before most classes", "A few times a week", "About once a week",
-           "Only occasionally", "I would not use it"] },
-
-  { id: "s04", type: "choice", t: "When in your day would you be most likely to use it?",
-    opts: ["Just before a class", "During a free period", "While planning at home",
-           "Before meeting a parent", "While travelling to school"] },
-
-  { id: "s05", type: "choice", t: "How was the amount on each card?",
-    opts: ["Too little — I wanted more detail", "About right",
-           "A little long", "Too long to use before a class"] },
-
-  { id: "s06", type: "scale", t: "How much did you trust the content on these cards?",
-    lo: "Not at all", hi: "Completely" },
-
-  { id: "s07", type: "scale", t: "After these cards, how confident do you feel about using AI in your teaching?",
-    lo: "Not confident", hi: "Very confident" },
-
-  { id: "s08", type: "choice", t: "Did these cards change how you think about using AI in class?",
-    opts: ["Yes, clearly", "Somewhat", "Not really", "No — I already worked this way"] },
-
-  { id: "s09", type: "choice", t: "If this became a real app, how should teachers get it?",
-    opts: ["The school should provide it", "The government or board should provide it",
-           "It should be free for any teacher", "I would pay for it myself", "I am not sure"] },
-
-  { id: "s10", type: "choice", t: "What would most likely stop you from using it?",
-    opts: ["No time during the school day", "Internet or device problems",
-           "My school would not allow it", "Not relevant to my subject or grade",
-           "I prefer my own material", "Nothing — I would use it"] }
-];
-
-const FREETEXT = {
-  id: "s11",
-  t: "In your own words",
-  hint: "What would make this genuinely useful in your week? And what did we get wrong? Write as much or as little as you like.",
-  placeholder: "Optional, but this is the part we learn the most from."
-};
-
-/* ---------- consent, shown before card 1 ---------- */
-
-const CONSENT = {
-  body: [
-    "This survey asks about your current attitudes and experiences with AI tools in teaching. There are no right or wrong answers. Your responses are confidential and will be used only for research purposes.",
-    "By proceeding I confirm that my participation is voluntary and I consent to my anonymised responses being used for academic research at the Faculty of Information Technology, University of Jyväskylä, Finland and publishing of the data in Finnish Social Science Data Archive."
-  ],
-  recorded: ["Which cards you were shown", "Your answer on each card",
-             "Your survey answers and anything you write", "The date and time, and how long each card was open"],
-  notRecorded: ["Your name, email or phone number", "Your school or location",
-                "Anything at all about your students", "Any cookie or tracker"],
-  agree: "I understand and I consent",
-  decline: "No thank you"
-};
-
-/* ============================================================
-   Below here is the app. You should not need to edit it to
-   change the content — the cards, the question and the survey
-   are all above.
-   ============================================================ */
-
-/* ---------- illustrations (inline SVG, nothing is fetched) ---------- */
-
-function il(inner) {
-  return '<svg class="il" viewBox="0 0 96 64" aria-hidden="true" focusable="false">' + inner + '</svg>';
-}
-
-const ILLUS = {
-  /* a reference that will not resolve */
-  ref: il('<rect class="m" x="8" y="14" width="50" height="36" rx="5"/><path class="s" d="M16 26h30M16 34h22"/><path class="s" d="M64 26l6-6a7 7 0 0 1 10 10l-4 4M78 42l-4 4a7 7 0 0 1-10-10"/><path class="f" d="M68 32l6 6"/>'),
-
-  /* two hands up, one child quiet */
-  quiet: il('<circle class="s" cx="18" cy="43" r="9"/><path class="s" d="M18 34V17"/><circle class="s" cx="48" cy="43" r="9"/><path class="s" d="M48 34V17"/><circle class="m" cx="78" cy="43" r="10"/><circle class="s" cx="78" cy="43" r="9"/><circle class="d" cx="78" cy="21" r="3.4"/>'),
-
-  /* the plan is AI-made, the thinking is not */
-  think: il('<rect class="m" x="6" y="12" width="30" height="40" rx="4"/><path class="s" d="M6 12h30v40H6z"/><path class="s" d="M13 24h16M13 32h16M13 40h10"/><path class="f" d="M44 32h12"/><path class="s" d="M52 27l5 5-5 5"/><path class="s" d="M72 46h10M74 51h6"/><path class="s" d="M77 18a10 10 0 0 1 5 18v4h-10v-4a10 10 0 0 1 5-18z"/>'),
-
-  /* a worked answer with one planted mistake */
-  error: il('<rect class="m" x="10" y="8" width="58" height="48" rx="5"/><path class="s" d="M20 20h38M20 30h38M20 41h16"/><ellipse class="s" cx="54" cy="41" rx="14" ry="9"/><circle class="d" cx="82" cy="41" r="3"/>'),
-
-  /* a percentage that is not proof */
-  detect: il('<path class="m" d="M12 46a36 36 0 0 1 72 0z"/><path class="s" d="M12 46a36 36 0 0 1 72 0"/><path class="s" d="M48 46l16-16"/><path class="s" d="M42 14a7 7 0 0 1 12 5c0 5-6 5-6 9"/><circle class="d" cx="48" cy="54" r="2.4"/>'),
-
-  /* the call that is not a complaint */
-  call: il('<rect class="m" x="30" y="6" width="36" height="52" rx="7"/><path class="s" d="M42 44a8 8 0 0 0 12 0"/><circle class="d" cx="43" cy="30" r="2.6"/><circle class="d" cx="53" cy="30" r="2.6"/><path class="s" d="M14 16l6 4M10 32h7M14 48l6-4M82 16l-6 4M86 32h-7M82 48l-6-4"/>'),
-
-  /* a vague ask versus a specified one */
-  task: il('<rect class="m" x="12" y="10" width="72" height="12" rx="6"/><rect class="m" x="12" y="26" width="56" height="12" rx="6"/><rect class="s" x="12" y="42" width="40" height="12" rx="6"/><circle class="d" cx="76" cy="48" r="3"/>'),
-
-  /* one idea, three explanations */
-  three: il('<circle class="d" cx="14" cy="32" r="4"/><path class="s" d="M18 32h20M38 32l18-18h22M38 32h40M38 32l18 18h22"/><rect class="m" x="78" y="8" width="14" height="12" rx="3"/><rect class="m" x="78" y="26" width="14" height="12" rx="3"/><rect class="m" x="78" y="44" width="14" height="12" rx="3"/>'),
-
-  /* a familiar answer, confidently wrong */
-  wrong: il('<rect class="m" x="10" y="8" width="76" height="40" rx="4"/><path class="s" d="M10 8h76v40H10z"/><path class="s" d="M48 48v8M34 60h28"/><path class="s" d="M42 22l12 12M54 22L42 34"/>'),
-
-  /* marks that have fallen */
-  marks: il('<path class="f" d="M14 8v44h70"/><path class="s" d="M22 17l16 12 13-5 19 18"/><circle class="d" cx="70" cy="42" r="3.6"/>')
-};
-
-const VERIFIED = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 1.8l2.4 2.1 3.2-.3.9 3.1 2.8 1.6-1.3 2.9 1.3 2.9-2.8 1.6-.9 3.1-3.2-.3L12 22.2l-2.4-2.1-3.2.3-.9-3.1L2.7 15.7 4 12.8 2.7 9.9l2.8-1.6.9-3.1 3.2.3z"/><path d="M8.3 12.4l2.5 2.5 4.9-5.3" fill="none" stroke="var(--post)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const TICK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-const SPARKLE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.6 4.8L18.5 9l-4.9 1.4L12 15l-1.6-4.6L5.5 9l4.9-1.2z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg>';
-const BANG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v6"/><path d="M12 16.5v.3"/></svg>';
-const EYE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3.2"/></svg>';
-const ARROWR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13"/><path d="M13 6l6 6-6 6"/></svg>';
-
-/* ---------- one block of a card ---------- */
-
-function blockHTML(b) {
-  if (b.t === "ai") {
-    return '<div class="b b-ai"><div class="who">' + SPARKLE + 'What the AI gave back</div>' +
-      '<p>' + esc(b.text) + '</p></div>';
-  }
-  if (b.t === "check") {
-    return '<div class="b b-check"><span class="ic">' + BANG + '</span>' +
-      '<p>' + esc(b.text) + '</p></div>';
-  }
-  if (b.t === "good" || b.t === "bad") {
-    return '<div class="b b-' + b.t + '">' +
-      (b.label ? '<div class="lab">' + esc(b.label) + '</div>' : '') +
-      '<ul>' + b.items.map(function (x) { return '<li><span>' + esc(x) + '</span></li>'; }).join("") + '</ul></div>';
-  }
-  if (b.t === "steps") {
-    return '<div class="b b-steps">' +
-      (b.label ? '<div class="lab">' + esc(b.label) + '</div>' : '') +
-      '<ol>' + b.items.map(function (x) { return '<li><span>' + esc(x) + '</span></li>'; }).join("") + '</ol></div>';
-  }
-  if (b.t === "say") {
-    return '<div class="b b-say">' +
-      (b.label ? '<div class="lab">' + esc(b.label) + '</div>' : '') +
-      b.items.map(function (x) { return '<div class="line">' + esc(x) + '</div>'; }).join("") + '</div>';
-  }
-  if (b.t === "avoid") {
-    return '<div class="b b-avoid"><b>Avoid</b><span>' + esc(b.text) + '</span></div>';
-  }
-  if (b.t === "work") {
-    return '<div class="b b-work">' + b.lines.map(function (l, i) {
-      return '<div class="row"><span class="n">' + (i === 0 ? "" : i) + '</span><span>' + esc(l) + '</span></div>';
-    }).join("") + '</div>';
-  }
-  return '<div class="b b-note">' + esc(b.text || "") + '</div>';
-}
-
-/* Blocks before revealFrom show immediately; the rest wait behind a tap. */
-function bodyHTML(c) {
-  const blocks = c.body || [];
-  const cut = (typeof c.revealFrom === "number") ? c.revealFrom : blocks.length;
-  const open = blocks.slice(0, cut).map(blockHTML).join("");
-  if (cut >= blocks.length) return open;
-  const hidden = blocks.slice(cut).map(blockHTML).join("");
-  return open +
-    '<button class="reveal-btn b" type="button" id="reveal-btn">' + EYE + (c.revealLabel || "Tap to see") + '</button>' +
-    '<div class="hidden-part" id="hidden-part">' + hidden + '</div>';
-}
-
-/* ============================================================
-   LOGGING
-   One row per answer, sent the moment it is given, so a teacher
-   who stops at card 6 still leaves six cards of usable data.
-   Nothing identifying is ever sent — see PAYLOAD below.
-   ============================================================ */
-
-let QUEUE = [];
-let BUSY = false;
-
-function endpointReady() {
-  return typeof LOG_ENDPOINT === "string" && LOG_ENDPOINT && LOG_ENDPOINT !== "PASTE_URL_HERE";
-}
-
-/* A random id for this sitting only. It is never stored, never
-   reused, and cannot be traced back to a person — it exists so
-   one teacher's ten answers can be read as one response. */
-function makeSession() {
-  try {
-    if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
-  } catch (e) { }
-  return "s-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 10);
-}
-
-const SESSION = makeSession();
-const STARTED = Date.now();
-
-function log(event, data) {
-  try {
-    const row = {
-      session: SESSION,
-      ts: new Date().toISOString(),
-      event: event,
-      card_id: "", question: "", answer: "", seconds: "", idx: "",
-      lang: (navigator.language || "")
-    };
-    if (data) for (const k in data) { if (k in row) row[k] = data[k]; }
-    row.event = event;
-    QUEUE.push(row);
-    flush();
-  } catch (e) { /* logging must never break the study */ }
-}
-
-function post(row) {
-  try {
-    const body = JSON.stringify(row);
-    if (navigator.sendBeacon) {
-      const blob = new Blob([body], { type: "text/plain;charset=UTF-8" });
-      if (navigator.sendBeacon(LOG_ENDPOINT, blob)) return Promise.resolve(true);
-    }
-    return fetch(LOG_ENDPOINT, {
-      method: "POST", body: body, keepalive: true, mode: "no-cors",
-      headers: { "Content-Type": "text/plain;charset=UTF-8" }
-    }).then(function () { return true; }).catch(function () { return false; });
-  } catch (e) { return Promise.resolve(false); }
-}
-
-function flush() {
-  try {
-    if (BUSY || !QUEUE.length) return;
-    if (!endpointReady()) {
-      while (QUEUE.length) console.log("[oppija]", QUEUE.shift());
-      return;
-    }
-    BUSY = true;
-    const batch = QUEUE; QUEUE = [];
-    Promise.all(batch.map(function (r) {
-      return post(r).then(function (ok) { return ok ? null : r; }).catch(function () { return r; });
-    })).then(function (res) {
-      res.forEach(function (r) { if (r) QUEUE.push(r); });
-    }).catch(function () {
-      batch.forEach(function (r) { QUEUE.push(r); });
-    }).then(function () { BUSY = false; });
-  } catch (e) { BUSY = false; }
-}
-
-window.addEventListener("online", flush);
-window.addEventListener("pagehide", flush);
-document.addEventListener("visibilitychange", function () {
-  if (document.visibilityState === "hidden") flush();
-});
-setInterval(flush, 15000);
-
-/* ============================================================
-   APP
-   ============================================================ */
-
-const main = document.getElementById("main");
-const stepEl = document.getElementById("step");
-const trackEl = document.getElementById("track");
-const toastEl = document.getElementById("toast");
-
-const STATE = { step: "consent", card: 0, cardEnteredAt: 0, survey: {}, text: "" };
-const TOTAL_STEPS = CARDS.length + 2;   /* consent + ten cards + survey */
-
-function esc(s) {
-  return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
-    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
-  });
-}
-
-let toastTimer = null;
-function toast(msg) {
-  toastEl.textContent = msg;
-  toastEl.classList.add("show");
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(function () { toastEl.classList.remove("show"); }, 2400);
-}
-
-function setProgress(done, label) {
-  trackEl.style.width = Math.round((done / TOTAL_STEPS) * 100) + "%";
-  stepEl.textContent = label || "";
-}
-
-function go(fn) { window.scrollTo(0, 0); fn(); }
-
-/* ---------- consent ---------- */
-
-function renderConsent() {
-  STATE.step = "consent";
-  setProgress(0, "");
-  document.getElementById("brandsub").textContent = "Research study";
-  main.innerHTML =
-    '<section class="screen">' +
-      '<div style="height:10px"></div>' +
-      '<h1>Before you start</h1>' +
-      '<div class="consent">' +
-        CONSENT.body.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join("") +
-        '<div class="what">' +
-          '<b>What is recorded</b>' +
-          '<ul>' + CONSENT.recorded.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul>' +
-        '</div>' +
-        '<div class="what" style="background:transparent;border:1px solid var(--line)">' +
-          '<b>What is never recorded</b>' +
-          '<ul>' + CONSENT.notRecorded.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul>' +
-        '</div>' +
-        '<p class="tiny" style="margin-top:14px">It takes about eight minutes. You can close this page at any point, and anything already answered stays anonymous.</p>' +
-      '</div>' +
-      '<div style="margin-top:16px">' +
-        '<button class="btn" id="agree" type="button">' + esc(CONSENT.agree) + '</button>' +
-        '<button class="btn ghost" id="decline" type="button" style="margin-top:10px">' + esc(CONSENT.decline) + '</button>' +
-      '</div>' +
-    '</section>';
-
-  document.getElementById("agree").onclick = function () {
-    log("consent_yes", {});
-    go(function () { renderCard(0); });
-  };
-  document.getElementById("decline").onclick = function () {
-    log("consent_no", {});
-    go(renderDeclined);
-  };
-}
-
-function renderDeclined() {
-  STATE.step = "declined";
-  setProgress(0, "");
-  main.innerHTML =
-    '<section class="screen done">' +
-      '<h2>That is absolutely fine.</h2>' +
-      '<p class="lede" style="max-width:320px;margin:12px auto 0">Thank you for taking the time to look. Nothing has been recorded apart from the fact that someone declined.</p>' +
-      '<p class="lede" style="margin-top:18px">You can close this page.</p>' +
-    '</section>';
-  flush();
-}
-
-/* ---------- cards ---------- */
-
-function renderCard(i) {
-  STATE.step = "card";
-  STATE.card = i;
-  STATE.cardEnteredAt = Date.now();
-  const c = CARDS[i];
-  setProgress(i + 1, "Card " + (i + 1) + " of " + CARDS.length);
-  document.getElementById("brandsub").textContent = c.module + " · " + c.topic;
-
-  main.innerHTML =
-    '<section class="screen card" data-cat="' + esc(c.module) + '">' +
-      '<article class="post">' +
-        '<div class="head">' +
-          '<span class="avatar" aria-hidden="true">O</span>' +
-          '<span class="who"><b>oppija' + VERIFIED + '</b>' +
-            '<span><span class="tag">' + esc(c.module) + '</span> · ' + esc(c.topic) + '</span></span>' +
-        '</div>' +
-        '<div class="media">' +
-          (ILLUS[c.illus] ? '<div class="illus">' + ILLUS[c.illus] + '</div>' : '') +
-          '<h2>' + esc(c.title) + '</h2>' +
-          (c.setup ? '<p class="setup">' + esc(c.setup) + '</p>' : '') +
-          bodyHTML(c) +
-          '<div class="away"><span class="ic">' + ARROWR + '</span><p>' + esc(c.takeaway) + '</p></div>' +
-        '</div>' +
-        '<div class="ask">' +
-          '<p class="q">' + esc(ASK.q) + '</p>' +
-          '<div class="opts">' +
-            ASK.opts.map(function (o, n) {
-              return '<button class="opt" type="button" data-a="' + n + '">' +
-                '<span class="dot"></span><span>' + esc(o) + '</span></button>';
-            }).join("") +
-          '</div>' +
-        '</div>' +
-      '</article>' +
-      '<p class="tiny foot">One tap, then the next card.</p>' +
-    '</section>';
-
-  log("card_view", { card_id: c.id, idx: i + 1 });
-
-  /* whether a teacher bothers to tap the reveal is itself a finding */
-  const rb = document.getElementById("reveal-btn");
-  if (rb) {
-    rb.onclick = function () {
-      document.getElementById("hidden-part").classList.add("open");
-      rb.remove();
-      log("card_reveal", {
-        card_id: c.id, idx: i + 1,
-        seconds: Math.round((Date.now() - STATE.cardEnteredAt) / 1000)
-      });
-    };
-  }
-
-  let answered = false;
-  Array.prototype.forEach.call(main.querySelectorAll("[data-a]"), function (b) {
-    b.onclick = function () {
-      if (answered) return;
-      answered = true;
-      b.classList.add("on");
-      const n = +b.dataset.a;
-      log("card_answer", {
-        card_id: c.id, idx: i + 1,
-        question: ASK.q, answer: ASK.opts[n],
-        seconds: Math.round((Date.now() - STATE.cardEnteredAt) / 1000)
-      });
-      setTimeout(function () {
-        go(function () {
-          if (i + 1 < CARDS.length) renderCard(i + 1);
-          else renderSurvey();
-        });
-      }, 420);
-    };
-  });
-}
-
-/* ---------- survey ---------- */
-
-function renderSurvey() {
-  STATE.step = "survey";
-  setProgress(CARDS.length + 1, "Last part");
-  document.getElementById("brandsub").textContent = "A few questions about all of it";
-
-  main.innerHTML =
-    '<section class="screen">' +
-      '<div style="height:10px"></div>' +
-      '<h1>Last part</h1>' +
-      '<p class="lede">Ten quick questions about the whole set, then one box where you can say whatever you like. Nothing here is compulsory.</p>' +
-      SURVEY.map(function (q, n) {
-        let body;
-        if (q.type === "scale") {
-          body = '<div class="scale" data-q="' + q.id + '">' +
-            [1, 2, 3, 4, 5].map(function (v) {
-              return '<button type="button" data-v="' + v + '">' + v + '</button>';
-            }).join("") + '</div>' +
-            '<div class="scale-ends"><span>' + esc(q.lo) + '</span><span>' + esc(q.hi) + '</span></div>';
-        } else {
-          body = '<div class="opts" data-q="' + q.id + '">' +
-            q.opts.map(function (o) {
-              return '<button class="opt" type="button" data-v="' + esc(o) + '">' +
-                '<span class="dot"></span><span>' + esc(o) + '</span></button>';
-            }).join("") + '</div>';
-        }
-        return '<div class="qblock">' +
-          '<div class="qn">QUESTION ' + (n + 1) + ' OF ' + SURVEY.length + '</div>' +
-          '<div class="qt">' + esc(q.t) + '</div>' + body + '</div>';
-      }).join("") +
-
-      '<div class="qblock">' +
-        '<div class="qn">IN YOUR OWN WORDS</div>' +
-        '<div class="qt">' + esc(FREETEXT.hint) + '</div>' +
-        '<textarea id="freetext" placeholder="' + esc(FREETEXT.placeholder) + '"></textarea>' +
-      '</div>' +
-
-      '<button class="btn" id="submit" type="button" style="margin-top:18px">Submit and finish</button>' +
-      '<p class="tiny foot">You can submit with questions left blank.</p>' +
-    '</section>';
-
-  /* each answer is logged as it is given, so a part-finished survey
-     still counts for something */
-  Array.prototype.forEach.call(main.querySelectorAll("[data-q]"), function (group) {
-    const qid = group.dataset.q;
-    const q = SURVEY.filter(function (x) { return x.id === qid; })[0];
-    Array.prototype.forEach.call(group.querySelectorAll("button"), function (b) {
-      b.onclick = function () {
-        Array.prototype.forEach.call(group.querySelectorAll("button"), function (o) {
-          o.classList.remove("on");
-        });
-        b.classList.add("on");
-        STATE.survey[qid] = b.dataset.v;
-        log("survey_answer", { question: q.t, answer: b.dataset.v, idx: qid });
-      };
-    });
-  });
-
-  document.getElementById("submit").onclick = function () {
-    const txt = (document.getElementById("freetext").value || "").trim();
-    if (txt) log("free_text", { question: FREETEXT.t, answer: txt.slice(0, 4000), idx: FREETEXT.id });
-    log("survey_submit", {
-      answer: Object.keys(STATE.survey).length + " of " + SURVEY.length + " answered",
-      seconds: Math.round((Date.now() - STARTED) / 1000)
-    });
-    flush();
-    go(renderDone);
-  };
-}
-
-/* ---------- done ---------- */
-
-function renderDone() {
-  STATE.step = "done";
-  setProgress(TOTAL_STEPS, "Finished");
-  document.getElementById("brandsub").textContent = "Thank you";
-  main.innerHTML =
-    '<section class="screen done">' +
-      '<div class="mark">' + TICK + '</div>' +
-      '<h1>Thank you.</h1>' +
-      '<p class="lede" style="max-width:340px;margin:14px auto 0">Your answers are in, anonymously. They go straight into deciding what the real app should do.</p>' +
-      '<p class="tiny" style="margin-top:22px">Faculty of Information Technology, University of Jyväskylä</p>' +
-      '<p class="tiny" style="margin-top:6px">You can close this page now.</p>' +
-    '</section>';
-  flush();
-}
-
-/* ---------- boot ---------- */
-
-try {
-  renderConsent();
-  log("opened", {});
-} catch (e) {
-  console.error(e);
-}
-</script>
+<script src="/educator-ai-literacy-teacher-training-research-shenoy-saarela/ask.js"></script>
 </body>
 </html>
